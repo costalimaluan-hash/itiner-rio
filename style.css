@@ -1,0 +1,882 @@
+/* ==========================================
+   RESET
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    color: #172033;
+    font-size: 18px;
+    line-height: 1.7;
+    transition: background 0.3s, color 0.3s;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+a {
+    color: inherit;
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.topo {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    min-height: 75px;
+    padding: 0 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 900;
+    color: #075985;
+}
+
+.logo span {
+    color: #0ea5e9;
+}
+
+.menu {
+    display: flex;
+    gap: 5px;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 10px 13px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.menu a:hover,
+.menu a:focus {
+    background: #e0f2fe;
+    color: #075985;
+}
+
+.menu-mobile {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   PAINEL DE ACESSIBILIDADE
+========================================== */
+
+.painel-acessibilidade {
+    background: #022c45;
+    color: white;
+    padding: 10px 20px;
+}
+
+.painel-titulo {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.controles {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.controles button {
+    border: 1px solid #94a3b8;
+    background: white;
+    color: #172033;
+    border-radius: 7px;
+    padding: 7px 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.controles button:hover,
+.controles button:focus {
+    background: #facc15;
+    color: black;
+    outline: 3px solid #38bdf8;
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+    max-width: 1200px;
+    min-height: 650px;
+    margin: auto;
+    padding: 80px 25px;
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e0f2fe;
+    color: #075985;
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #0284c7;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 21px;
+    color: #475569;
+    margin-bottom: 30px;
+}
+
+.hero-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    border: none;
+    border-radius: 9px;
+    padding: 14px 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn.principal {
+    background: #075985;
+    color: white;
+}
+
+.btn.principal:hover {
+    background: #0c4a6e;
+}
+
+.btn.secundario {
+    background: white;
+    color: #075985;
+    border: 2px solid #075985;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   OLHO
+========================================== */
+
+.olho-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo-externo {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #bae6fd,
+        #0284c7
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 30px 70px rgba(2, 132, 199, 0.3);
+}
+
+.iris {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+
+    background:
+        repeating-radial-gradient(
+            circle,
+            #0ea5e9 0,
+            #075985 8px,
+            #0284c7 16px
+        );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 15px solid white;
+}
+
+.pupila {
+    width: 80px;
+    height: 80px;
+    background: #020617;
+    border-radius: 50%;
+
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+}
+
+
+/* ==========================================
+   ESTATÍSTICAS
+========================================== */
+
+.estatisticas {
+    max-width: 1200px;
+    margin: 0 auto 80px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    border-top: 1px solid #cbd5e1;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.estatistica {
+    padding: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    border-right: 1px solid #cbd5e1;
+}
+
+.estatistica:last-child {
+    border-right: none;
+}
+
+.estatistica strong {
+    font-size: 30px;
+    color: #0284c7;
+}
+
+
+/* ==========================================
+   SEÇÕES
+========================================== */
+
+.secao {
+    max-width: 1200px;
+    margin: auto;
+    padding: 90px 25px;
+}
+
+.titulo-secao {
+    margin-bottom: 45px;
+}
+
+.titulo-secao > span {
+    color: #0284c7;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.titulo-secao h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.1;
+    max-width: 800px;
+    margin-top: 12px;
+    letter-spacing: -2px;
+}
+
+
+/* ==========================================
+   SOBRE
+========================================== */
+
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.texto-grande {
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+.destaque {
+    background: #075985;
+    color: white;
+    border-radius: 20px;
+    padding: 35px;
+}
+
+.destaque h3 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.icone {
+    font-size: 45px;
+}
+
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #dbe3eb;
+    border-radius: 16px;
+    padding: 28px;
+
+    transition: 0.25s;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.1);
+}
+
+.card-icone {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+
+    background: #e0f2fe;
+    color: #0284c7;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.card a {
+    color: #0284c7;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   FUNDO AZUL
+========================================== */
+
+.fundo-azul {
+    max-width: none;
+    background: #075985;
+    color: white;
+    padding-left: max(25px, calc((100% - 1150px) / 2));
+    padding-right: max(25px, calc((100% - 1150px) / 2));
+}
+
+.claro > span {
+    color: #7dd3fc;
+}
+
+.claro h2 {
+    color: white;
+}
+
+
+/* ==========================================
+   CUIDADOS
+========================================== */
+
+.lista-cuidados {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.lista-cuidados > div {
+    border-top: 2px solid #7dd3fc;
+    padding-top: 20px;
+}
+
+.lista-cuidados span {
+    color: #7dd3fc;
+    font-weight: bold;
+}
+
+.lista-cuidados h3 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.lista-cuidados p {
+    color: #dbeafe;
+}
+
+
+/* ==========================================
+   ACESSIBILIDADE
+========================================== */
+
+.acessibilidade-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.acessibilidade-grid article {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.acessibilidade-grid article > span {
+    font-size: 35px;
+}
+
+.acessibilidade-grid h3 {
+    margin: 15px 0 8px;
+}
+
+
+/* ==========================================
+   DICAS
+========================================== */
+
+.dicas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.dica {
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    border-left: 5px solid #0284c7;
+
+    display: flex;
+    gap: 20px;
+}
+
+.dica strong {
+    color: #0284c7;
+    font-size: 25px;
+}
+
+
+/* ==========================================
+   FAQ
+========================================== */
+
+.faq {
+    max-width: 900px;
+}
+
+details {
+    background: white;
+    border: 1px solid #dbe3eb;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    padding: 20px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+details p {
+    margin-top: 15px;
+    color: #475569;
+}
+
+
+/* ==========================================
+   FORMULÁRIO
+========================================== */
+
+.contato {
+    padding-bottom: 110px;
+}
+
+form {
+    max-width: 800px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+input,
+textarea {
+    width: 100%;
+    border: 2px solid #cbd5e1;
+    border-radius: 9px;
+    padding: 14px;
+    background: white;
+    color: #172033;
+}
+
+input:focus,
+textarea:focus {
+    outline: 4px solid #facc15;
+    border-color: #0284c7;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    background: #020617;
+    color: white;
+    padding: 45px 25px;
+    text-align: center;
+}
+
+footer .logo {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    margin-top: 20px;
+    color: #94a3b8;
+}
+
+
+/* ==========================================
+   BOTÃO TOPO
+========================================== */
+
+.voltar-topo {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #0284c7;
+    color: white;
+
+    font-size: 25px;
+    cursor: pointer;
+
+    display: none;
+}
+
+.voltar-topo:hover {
+    background: #075985;
+}
+
+
+/* ==========================================
+   MODOS DE ACESSIBILIDADE
+========================================== */
+
+body.alto-contraste {
+    background: #000;
+    color: #fff;
+}
+
+body.alto-contraste .topo {
+    background: #000;
+    border-color: white;
+}
+
+body.alto-contraste .menu a,
+body.alto-contraste .logo {
+    color: white;
+}
+
+body.alto-contraste .card,
+body.alto-contraste .dica,
+body.alto-contraste details,
+body.alto-contraste input,
+body.alto-contraste textarea {
+    background: #000;
+    color: white;
+    border-color: white;
+}
+
+body.alto-contraste h1,
+body.alto-contraste h2,
+body.alto-contraste h3 {
+    color: #ffff00;
+}
+
+body.alto-contraste a {
+    color: #00ffff;
+}
+
+body.modo-escuro {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+body.modo-escuro .topo {
+    background: #111827;
+    border-color: #334155;
+}
+
+body.modo-escuro .card,
+body.modo-escuro .dica,
+body.modo-escuro details,
+body.modo-escuro input,
+body.modo-escuro textarea {
+    background: #1e293b;
+    color: white;
+    border-color: #475569;
+}
+
+body.modo-escuro .card p,
+body.modo-escuro details p {
+    color: #cbd5e1;
+}
+
+body.escala-cinza {
+    filter: grayscale(100%);
+}
+
+body.texto-espacado {
+    letter-spacing: 2px;
+    word-spacing: 5px;
+    line-height: 2;
+}
+
+body.links-destacados a {
+    background: #ffff00;
+    color: #000 !important;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   FOCO
+========================================== */
+
+button:focus,
+a:focus,
+input:focus,
+textarea:focus,
+summary:focus {
+    outline: 4px solid #facc15;
+    outline-offset: 2px;
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-botoes {
+        justify-content: center;
+    }
+
+    .cards,
+    .acessibilidade-grid,
+    .lista-cuidados {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .olho-visual {
+        order: -1;
+    }
+}
+
+
+@media (max-width: 750px) {
+
+    .menu-mobile {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        right: 0;
+
+        background: white;
+
+        flex-direction: column;
+        padding: 15px;
+        box-shadow: 0 10px 20px rgba(0,0,0,.1);
+    }
+
+    .menu.aberto {
+        display: flex;
+    }
+
+    .estatisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .estatistica {
+        border-bottom: 1px solid #cbd5e1;
+    }
+
+    .sobre-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dicas {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    body {
+        font-size: 17px;
+    }
+
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        letter-spacing: -2px;
+    }
+
+    .circulo-externo {
+        width: 250px;
+        height: 250px;
+    }
+
+    .iris {
+        width: 160px;
+        height: 160px;
+    }
+
+    .pupila {
+        width: 55px;
+        height: 55px;
+    }
+
+    .estatisticas,
+    .cards,
+    .acessibilidade-grid,
+    .lista-cuidados {
+        grid-template-columns: 1fr;
+    }
+
+    .estatistica {
+        border-right: none;
+    }
+
+    .secao {
+        padding: 60px 20px;
+    }
+
+    .controles button {
+        flex: 1;
+    }
+}

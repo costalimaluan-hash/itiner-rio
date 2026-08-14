@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<button onclick="lerPagina()">
+    🔊 Ler página
+</button>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Site educativo sobre visão, saúde ocular e acessibilidade para pessoas com baixa visão.">
+
+    <title>VisioAcess | Visão e Acessibilidade</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==============================
+         CABEÇALHO
+    =============================== -->
+
+    <header class="topo">
+
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo">
+                <span>◉</span> VisioAcess
+            </a>
+
+            <button class="menu-mobile"
+                aria-label="Abrir menu"
+                onclick="abrirMenu()">
+                ☰
+            </button>
+
+            <div class="menu" id="menu">
+
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#problemas">Visão</a>
+                <a href="#cuidados">Cuidados</a>
+                <a href="#acessibilidade">Acessibilidade</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contato">Contato</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==============================
+         PAINEL DE ACESSIBILIDADE
+    =============================== -->
+
+    <aside class="painel-acessibilidade">
+
+        <div class="painel-titulo">
+            <span>♿</span>
+            <strong>Acessibilidade</strong>
+        </div>
+
+        <div class="controles">
+
+            <button onclick="aumentarFonte()"
+                aria-label="Aumentar tamanho do texto">
+                A+
+            </button>
+
+            <button onclick="diminuirFonte()"
+                aria-label="Diminuir tamanho do texto">
+                A-
+            </button>
+
+            <button onclick="altoContraste()">
+                ◐ Contraste
+            </button>
+
+            <button onclick="modoEscuro()">
+                ☾ Modo escuro
+            </button>
+
+            <button onclick="escalaCinza()">
+                ◉ Cinza
+            </button>
+
+            <button onclick="aumentarEspacamento()">
+                ↔ Espaçamento
+            </button>
+
+            <button onclick="destacarLinks()">
+                🔗 Links
+            </button>
+
+            <button onclick="lerPagina()">
+                🔊 Ler página
+            </button>
+
+            <button onclick="pararLeitura()">
+                ⏹ Parar
+            </button>
+
+            <button onclick="resetarAcessibilidade()">
+                ↺ Resetar
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ==============================
+         CONTEÚDO PRINCIPAL
+    =============================== -->
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-texto">
+
+                <span class="tag">
+                    ♿ Tecnologia + Inclusão
+                </span>
+
+                <h1>
+                    Enxergar melhor.
+                    <span>Viver melhor.</span>
+                </h1>
+
+                <p>
+                    Informação sobre saúde visual e tecnologia
+                    acessível para tornar a internet mais inclusiva.
+                </p>
+
+                <div class="hero-botoes">
+
+                    <a href="#sobre" class="btn principal">
+                        Conheça o projeto
+                    </a>
+
+                    <button class="btn secundario"
+                        onclick="lerPagina()">
+                        🔊 Ouvir conteúdo
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="olho-visual">
+
+                <div class="circulo-externo">
+
+                    <div class="iris">
+
+                        <div class="pupila"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ESTATÍSTICAS -->
+
+        <section class="estatisticas">
+
+            <div class="estatistica">
+
+                <strong>01</strong>
+
+                <span>
+                    Saúde<br>
+                    ocular
+                </span>
+
+            </div>
+
+            <div class="estatistica">
+
+                <strong>02</strong>
+
+                <span>
+                    Inclusão<br>
+                    digital
+                </span>
+
+            </div>
+
+            <div class="estatistica">
+
+                <strong>03</strong>
+
+                <span>
+                    Tecnologia<br>
+                    assistiva
+                </span>
+
+            </div>
+
+            <div class="estatistica">
+
+                <strong>04</strong>
+
+                <span>
+                    Informação<br>
+                    acessível
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+
+        <section class="secao" id="sobre">
+
+            <div class="titulo-secao">
+
+                <span>01 — SOBRE</span>
+
+                <h2>
+                    Entenda a importância
+                    da visão
+                </h2>
+
+            </div>
+
+            <div class="sobre-grid">
+
+                <div>
+
+                    <p class="texto-grande">
+                        A visão permite perceber cores, formas,
+                        movimentos e detalhes do ambiente.
+                    </p>
+
+                    <p>
+                        Por isso, cuidar da saúde ocular e garantir
+                        acessibilidade são ações importantes para
+                        proporcionar mais autonomia e qualidade de vida.
+                    </p>
+
+                </div>
+
+                <div class="destaque">
+
+                    <span class="icone">◉</span>
+
+                    <h3>
+                        A tecnologia pode ajudar
+                    </h3>
+
+                    <p>
+                        Recursos digitais podem adaptar conteúdos
+                        às necessidades de diferentes usuários.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TIPOS DE PROBLEMAS -->
+
+        <section class="secao" id="problemas">
+
+            <div class="titulo-secao">
+
+                <span>02 — VISÃO</span>
+
+                <h2>
+                    Conheça alguns problemas visuais
+                </h2>
+
+            </div>
+
+            <div class="cards">
+
+                <article class="card">
+
+                    <div class="card-icone">
+                        ◉
+                    </div>
+
+                    <h3>Miopia</h3>
+
+                    <p>
+                        Pode dificultar a visualização de objetos
+                        que estão distantes.
+                    </p>
+
+                    <a href="#cuidados">
+                        Saiba mais →
+                    </a>
+
+                </article>
+
+
+                <article class="card">
+
+                    <div class="card-icone">
+                        ◌
+                    </div>
+
+                    <h3>Hipermetropia</h3>
+
+                    <p>
+                        Pode causar dificuldade principalmente
+                        na visualização de objetos próximos.
+                    </p>
+
+                    <a href="#cuidados">
+                        Saiba mais →
+                    </a>
+
+                </article>
+
+
+                <article class="card">
+
+                    <div class="card-icone">
+                        ◍
+                    </div>
+
+                    <h3>Astigmatismo</h3>
+
+                    <p>
+                        Pode provocar visão desfocada ou distorcida
+                        em diferentes distâncias.
+                    </p>
+
+                    <a href="#cuidados">
+                        Saiba mais →
+                    </a>
+
+                </article>
+
+
+                <article class="card">
+
+                    <div class="card-icone">
+                        ◎
+                    </div>
+
+                    <h3>Baixa visão</h3>
+
+                    <p>
+                        Pode reduzir significativamente a capacidade
+                        visual e exigir recursos de acessibilidade.
+                    </p>
+
+                    <a href="#acessibilidade">
+                        Recursos →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CUIDADOS -->
+
+        <section class="secao fundo-azul" id="cuidados">
+
+            <div class="titulo-secao claro">
+
+                <span>03 — PREVENÇÃO</span>
+
+                <h2>
+                    Cuidados com a saúde dos olhos
+                </h2>
+
+            </div>
+
+            <div class="lista-cuidados">
+
+                <div>
+                    <span>01</span>
+
+                    <h3>Consultas</h3>
+
+                    <p>
+                        Faça avaliações oftalmológicas regularmente.
+                    </p>
+                </div>
+
+                <div>
+                    <span>02</span>
+
+                    <h3>Iluminação</h3>
+
+                    <p>
+                        Utilize iluminação adequada durante a leitura.
+                    </p>
+                </div>
+
+                <div>
+                    <span>03</span>
+
+                    <h3>Telas</h3>
+
+                    <p>
+                        Faça pausas durante períodos prolongados
+                        utilizando dispositivos digitais.
+                    </p>
+                </div>
+
+                <div>
+                    <span>04</span>
+
+                    <h3>Proteção</h3>
+
+                    <p>
+                        Proteja os olhos de situações que possam
+                        causar lesões.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACESSIBILIDADE -->
+
+        <section class="secao" id="acessibilidade">
+
+            <div class="titulo-secao">
+
+                <span>04 — ACESSIBILIDADE</span>
+
+                <h2>
+                    Um site para todos
+                </h2>
+
+            </div>
+
+            <p class="texto-grande">
+                Pessoas com baixa visão podem utilizar diferentes
+                tecnologias e adaptações para acessar conteúdos digitais.
+            </p>
+
+            <div class="acessibilidade-grid">
+
+                <article>
+                    <span>🔎</span>
+                    <h3>Ampliação</h3>
+                    <p>
+                        Aumentar textos e elementos facilita a leitura.
+                    </p>
+                </article>
+
+                <article>
+                    <span>◐</span>
+                    <h3>Contraste</h3>
+                    <p>
+                        Cores contrastantes podem melhorar a percepção
+                        dos elementos.
+                    </p>
+                </article>
+
+                <article>
+                    <span>🔊</span>
+                    <h3>Leitura</h3>
+                    <p>
+                        A síntese de voz pode transformar textos em áudio.
+                    </p>
+                </article>
+
+                <article>
+                    <span>⌨</span>
+                    <h3>Teclado</h3>
+                    <p>
+                        A navegação pelo teclado aumenta a autonomia.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- DICAS -->
+
+        <section class="secao">
+
+            <div class="titulo-secao">
+
+                <span>05 — DICAS</span>
+
+                <h2>
+                    Pequenas mudanças fazem diferença
+                </h2>
+
+            </div>
+
+            <div class="dicas">
+
+                <div class="dica">
+                    <strong>01</strong>
+                    <p>
+                        Aumente o tamanho do texto quando necessário.
+                    </p>
+                </div>
+
+                <div class="dica">
+                    <strong>02</strong>
+                    <p>
+                        Utilize contraste elevado para facilitar a leitura.
+                    </p>
+                </div>
+
+                <div class="dica">
+                    <strong>03</strong>
+                    <p>
+                        Evite blocos de texto muito longos.
+                    </p>
+                </div>
+
+                <div class="dica">
+                    <strong>04</strong>
+                    <p>
+                        Dê preferência a páginas com navegação simples.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+
+        <section class="secao" id="faq">
+
+            <div class="titulo-secao">
+
+                <span>06 — FAQ</span>
+
+                <h2>
+                    Perguntas frequentes
+                </h2>
+
+            </div>
+
+            <div class="faq">
+
+                <details>
+
+                    <summary>
+                        O que é baixa visão?
+                    </summary>
+
+                    <p>
+                        Baixa visão é uma redução significativa da capacidade
+                        visual que pode dificultar atividades do cotidiano.
+                    </p>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        O site possui recursos de acessibilidade?
+                    </summary>
+
+                    <p>
+                        Sim. O projeto possui ferramentas como aumento
+                        de fonte, contraste, espaçamento, destaque de links
+                        e leitura em voz alta.
+                    </p>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        Posso usar o site pelo celular?
+                    </summary>
+
+                    <p>
+                        Sim. O layout foi desenvolvido para se adaptar
+                        a celulares, tablets e computadores.
+                    </p>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        A leitura em voz alta funciona em qualquer navegador?
+                    </summary>
+
+                    <p>
+                        O recurso depende do suporte do navegador à
+                        API de síntese de voz.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+
+        <section class="secao contato" id="contato">
+
+            <div class="titulo-secao">
+
+                <span>07 — CONTATO</span>
+
+                <h2>
+                    Entre em contato
+                </h2>
+
+            </div>
+
+            <form id="formulario">
+
+                <div class="campo">
+
+                    <label for="nome">
+                        Nome
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="email">
+                        E-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="mensagem">
+                        Mensagem
+                    </label>
+
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="6"
+                        placeholder="Digite sua mensagem"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn principal">
+                    Enviar mensagem →
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==============================
+         RODAPÉ
+    =============================== -->
+
+    <footer>
+
+        <div class="logo">
+            <span>◉</span> VisioAcess
+        </div>
+
+        <p>
+            Tecnologia, informação e acessibilidade.
+        </p>
+
+        <p class="copyright">
+            © 2026 VisioAcess — Projeto educativo.
+        </p>
+
+    </footer>
+
+
+    <!-- BOTÃO VOLTAR AO TOPO -->
+
+    <button
+        id="topoBtn"
+        class="voltar-topo"
+        onclick="voltarTopo()"
+        aria-label="Voltar ao topo">
+        ↑
+    </button>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
